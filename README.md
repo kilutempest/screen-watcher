@@ -31,7 +31,7 @@ when the word appears and re-arms after it disappears.
 | `scripts/fetch_runtime.py` | Downloads a Windows Python + Tk + Tesseract runtime from conda-forge and trims it |
 | `installer/installer.nsi` | NSIS installer script |
 | `build.sh` | Builds `dist/ScreenWatcher-Setup-<version>.exe` |
-| `.github/workflows/build.yml` | CI build; pushing a `v*` tag publishes a Release with the installer |
+| `.github/workflows/build.yml` | CI build; publishing a GitHub Release attaches the installer to it |
 
 ## Build
 
@@ -42,7 +42,7 @@ sudo apt-get install nsis
 ./build.sh 1.0.0
 ```
 
-Or let GitHub Actions do it: push a tag such as `v1.0.0` and the installer is attached to a new Release.
+Or let GitHub Actions do it: create a Release on GitHub (e.g. tag `v1.0.0`) and the installer is built and attached to it automatically.
 
 ## Running from source on Windows
 
