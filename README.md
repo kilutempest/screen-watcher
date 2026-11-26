@@ -53,6 +53,10 @@ pip install mss pillow pytesseract
 python app/screen_watcher.pyw
 ```
 
+## License
+
+MIT for this project's own code (see `LICENSE`).
+
 ## Third-party software
 
 The installer bundles Python (PSF License), Tcl/Tk (BSD-style), Tesseract OCR and Leptonica (Apache 2.0 / BSD-2),
